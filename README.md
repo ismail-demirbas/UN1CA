@@ -64,6 +64,10 @@ Any form of contribution, suggestions, bug report or feature request for the pro
 
 \* Requires a valid keybox
 
+<p align="center">
+  <a href="https://sourceforge.net/projects/un1ca-fork/files/"><img loading="lazy" src="https://img.shields.io/badge/Download-SourceForge-ff6600?style=for-the-badge&logo=sourceforge&logoColor=white"/></a>
+</p>
+
 # Licensing
 This project is licensed under the terms of the [GNU General Public License v3.0](LICENSE). External dependencies might be distributed under a different license, such as:
 - [android-tools](https://github.com/nmeum/android-tools), licensed under the [Apache License 2.0](https://github.com/nmeum/android-tools/blob/master/LICENSE)
