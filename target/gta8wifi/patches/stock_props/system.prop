@@ -1,0 +1,5 @@
+ro.build.product=gta8wifi
+ro.build.flavor=gta8wifixx-user
+ro.product.system.device=gta8wifi
+ro.product.system.model=SM-X200
+ro.product.system.name=gta8wifixx

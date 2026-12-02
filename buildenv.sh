@@ -99,6 +99,7 @@ fi
 
 unset -f _GET_SRC_DIR
 
+export LC_ALL=C.UTF-8
 export DEBUG=false
 export SRC_DIR
 export OUT_DIR="$SRC_DIR/out"

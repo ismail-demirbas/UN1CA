@@ -5,6 +5,20 @@
 # - DO NOT add any parenthesis or statements (eg. "fabriccrypto" and NOT "expanttypeattribute ... (fabriccrypto)")
 # - DO NOT add unnecessary types or remove the existing ones unless they aren't necessary anymore for all devices
 
+# gta8wifi (A8 vendor 30.0)
+ENTRIES+="
+DMM-daemon
+DMM-daemon_exec
+data_transfer
+data_transfer_exec
+fpspolicy-server_service
+proc_partition
+sec-ril
+sec-ril_exec
+sec-sh
+sec-sh_exec
+"
+
 # One UI 8.0 additions
 ENTRIES+="
 heatmap_default

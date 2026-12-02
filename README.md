@@ -28,32 +28,12 @@ Any form of contribution, suggestions, bug report or feature request for the pro
 
 # Features
 ### Core features:
-- Based on the latest stable Galaxy S22 firmware
-- EROFS powered
+- Based on the latest stable Galaxy Tab A9 Wifi
+- EXT4 powered
 - Galaxy S25 wallpapers/sounds included
-- Galaxy AI support
-  - Audio eraser
-  - Browsing assist
-  - Call assist
-  - Drawing assist
-  - Interpreter
-  - Note assist
-  - Now brief
-  - Photo assist
-  - Semantic search
-  - Transcript assist
-  - Writing assist
 - High end animations
 - Native/live blur support
-- AOD clock transition support
-- Adaptive color tone support
-- Adaptive refresh rate support
-- Extra brightness support
-- Picture remaster support
-- Object, shadow and reflection eraser support
-- Image clipper support
 - Multi user support
-- Samsung DeX support*
 - Camera privacy toggle support
 - Debloated from useless system services/additional apps
 - Dual Messenger available for all apps

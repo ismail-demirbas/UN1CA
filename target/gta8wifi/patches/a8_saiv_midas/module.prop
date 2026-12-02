@@ -1,0 +1,4 @@
+id=a8_saiv_midas
+name=A8 saiv + midas stubs
+author=ismail
+description=Uses A8 stock saiv; stubs midas/singletake paths so legacy/saiv skip A9 donor copies.

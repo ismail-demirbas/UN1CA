@@ -80,7 +80,7 @@ index 7ce9f057e..7547637d2 100644
 -
 -    iget-object v1, p0, Lcom/android/server/wm/ActivityTaskManagerService;->mUiContext:Landroid/content/Context;
 -
--    const v2, 0x1040f97
+-    const v2, 0x1040f98
 -
 -    invoke-virtual {v1, v2}, Landroid/content/Context;->getText(I)Ljava/lang/CharSequence;
 -

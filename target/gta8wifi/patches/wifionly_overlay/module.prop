@@ -1,0 +1,4 @@
+id=wifionly_overlay
+name=Wi-Fi only framework overlay
+author=ismail
+description=config_voice_capable/config_mobile_data_capable=false (minimal vendor RRO)

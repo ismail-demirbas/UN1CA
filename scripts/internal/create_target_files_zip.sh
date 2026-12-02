@@ -154,6 +154,11 @@ if [ -d "$WORK_DIR/kernel" ]; then
     done
 fi
 
+if [ -f "$SRC_DIR/target/$TARGET_CODENAME/vbmeta.img" ]; then
+    LOG "- Copying prebuilt vbmeta.img (as is)"
+    EVAL "cp -a \"$SRC_DIR/target/$TARGET_CODENAME/vbmeta.img\" \"$TMP_DIR/vbmeta.img\"" || exit 1
+fi
+
 LOG "- Generating build_info.txt"
 GENERATE_BUILD_INFO
 

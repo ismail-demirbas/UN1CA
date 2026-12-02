@@ -1,0 +1,4 @@
+id=composer_ext_noretry
+name=libcomposer_ext no-retry
+author=ismail
+description=libcomposer_ext HIDL ClientImpl::Init erken donus (uyanma gecikmesi)
