@@ -28,11 +28,11 @@ Any form of contribution, suggestions, bug report or feature request for the pro
 
 # Features
 ### Core features:
-- Based on the latest stable Galaxy Tab A9 Wifi
+- Based on the latest stable Galaxy Tab A9+
 - EXT4 powered
 - Galaxy S25 wallpapers/sounds included
 - High end animations
-- Native/live blur support
+- Samsung Dex support
 - Multi user support
 - Camera privacy toggle support
 - Debloated from useless system services/additional apps

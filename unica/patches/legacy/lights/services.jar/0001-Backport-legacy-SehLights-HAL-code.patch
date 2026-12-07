@@ -671,13 +671,13 @@ index 643509f16..a8798ac9c 100644
      :goto_1b
      sput-boolean v16, Lcom/android/server/power/PowerManagerUtil;->SEC_FEATURE_SUPPORT_LEGACY_MISC_POWER_HAL:Z
  
--    if-eqz v10, :cond_1d
+-    if-eqz v8, :cond_1d
 -
--    invoke-static {v8, v0}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
+-    invoke-static {v9, v0}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
 -
--    move-result v3
+-    move-result v4
 -
--    if-ge v3, v1, :cond_1d
+-    if-ge v4, v1, :cond_1d
 -
 -    move/from16 v16, v2
 -
@@ -692,36 +692,6 @@ index 643509f16..a8798ac9c 100644
  
      const-string v1, "-1"
  
-@@ -1046,7 +1030,7 @@
- 
-     sput v1, Lcom/android/server/power/PowerManagerUtil;->LCD_FLASH_BRIGHTNESS:I
- 
--    if-eqz v9, :cond_1e
-+    if-eqz v9, :cond_1d
- 
-     invoke-static {v8, v0}, Landroid/os/SystemProperties;->getInt(Ljava/lang/String;I)I
- 
-@@ -1054,16 +1038,16 @@
- 
-     const/16 v0, 0x23
- 
--    if-lt v1, v0, :cond_1e
-+    if-lt v1, v0, :cond_1d
- 
-     move v0, v2
- 
--    goto :goto_1d
-+    goto :goto_1c
- 
--    :cond_1e
-+    :cond_1d
-     const/4 v0, 0x0
- 
--    :goto_1d
-+    :goto_1c
-     sput-boolean v0, Lcom/android/server/power/PowerManagerUtil;->SEC_FEATURE_DISPLAY_STATE_CONCURRENCY:Z
- 
-     sput-boolean v2, Lcom/android/server/power/PowerManagerUtil;->USE_SEC_LONG_TERM_MODEL:Z
 diff --git a/smali_classes2/vendor/samsung/hardware/light/ISehLights$Stub$Proxy.smali b/smali_classes2/vendor/samsung/hardware/light/ISehLights$Stub$Proxy.smali
 index c7d8dda02..c9b40fc54 100644
 --- a/smali_classes2/vendor/samsung/hardware/light/ISehLights$Stub$Proxy.smali

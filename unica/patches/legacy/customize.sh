@@ -196,7 +196,8 @@ fi
 if [ "$TARGET_PLATFORM_SDK_VERSION" -lt "36" ]; then
     if [ ! "$(GET_PROP "ro.telephony.sim_slots.count")" ] && \
             [ -f "$WORK_DIR/vendor/bin/secril_config_svc" ] && ! grep -q "ro.telephony.sim_slots.count" "$WORK_DIR/vendor/bin/secril_config_svc" && \
-            ! grep -q -r "config_num_physical_slots" "$WORK_DIR/vendor/overlay"; then
+            ! grep -q -r "config_num_physical_slots" "$WORK_DIR/vendor/overlay" && \
+            [ "$(unzip -p "$WORK_DIR/system/system/framework/telephony-common.jar" "classes*.dex" | grep -ac "Adjusting numPhysicalSlots")" -eq 0 ]; then
         PATCHED=true
         APPLY_PATCH "system" "system/framework/telephony-common.jar" \
             "$MODPATH/ril/telephony-common.jar/0001-Backport-legacy-UiccController-code.patch"
@@ -488,12 +489,18 @@ if [ "$TARGET_PLATFORM_SDK_VERSION" -lt "35" ] && [ ! -f "$SRC_DIR/target/$TARGE
         elif xxd -p -c 0 "$WORK_DIR/system/system/lib/libstagefright.so" | grep -q "30e8002877d1254c"; then
             HEX_PATCH "$WORK_DIR/system/system/lib/libstagefright.so" \
                 "30e8002877d1254c" "30e8002877e0254c"
+        elif xxd -p -c 0 "$WORK_DIR/system/system/lib/libstagefright.so" | grep -q "d2ec002848d1724c0620"; then
+            HEX_PATCH "$WORK_DIR/system/system/lib/libstagefright.so" \
+                "d2ec002848d1724c0620" "d2ec002848e0724c0620"
         else
             ABORT "No known patch available for the supplied libstagefright.so"
         fi
         if xxd -p -c 0 "$WORK_DIR/system/system/lib64/libstagefright.so" | grep -q "70690594205100347a9a40f9"; then
             HEX_PATCH "$WORK_DIR/system/system/lib64/libstagefright.so" \
                 "70690594205100347a9a40f9" "706905941f2003d57a9a40f9"
+        elif xxd -p -c 0 "$WORK_DIR/system/system/lib64/libstagefright.so" | grep -q "6f690594205100347a9a40f9"; then
+            HEX_PATCH "$WORK_DIR/system/system/lib64/libstagefright.so" \
+                "6f690594205100347a9a40f9" "6f6905941f2003d57a9a40f9"
         elif xxd -p -c 0 "$WORK_DIR/system/system/lib64/libstagefright.so" | grep -q "864d0594604d00347a9a40f9"; then
             HEX_PATCH "$WORK_DIR/system/system/lib64/libstagefright.so" \
                 "864d0594604d00347a9a40f9" "864d05941f2003d57a9a40f9"

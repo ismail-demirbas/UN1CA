@@ -245,14 +245,9 @@ fi
 # Disable VaultKeeper support
 # Before: [tbnz w8, #0, #0xXXXXXX]
 # After: [b #0xXXXXXX]
-LOG "- Patching \"28d76639340540f9fa3900b048050037\" to \"28d76639340540f9fa3900b02a000014\" in apex_payload/lib64/libbluetooth_jni.so"
+LOG "- Patching \"340540f9ba3800902897773948050037\" to \"340540f9ba380090289777392a000014\" in apex_payload/lib64/libbluetooth_jni.so"
 HEX_PATCH "$TMP_DIR/unknown/apex_payload/lib64/libbluetooth_jni.so" \
-    "28d76639340540f9fa3900b048050037" "28d76639340540f9fa3900b02a000014" > /dev/null
-
-# CP2 assert: HCI VSC 0xFC2D (len 1, val 01) gonderilmesin; bl -> mov w0, wzr
-LOG "- Patching \"a0859f5221008052e883003938240b94\" to \"a0859f5221008052e8830039e0031f2a\" in apex_payload/lib64/libbluetooth_jni.so"
-HEX_PATCH "$TMP_DIR/unknown/apex_payload/lib64/libbluetooth_jni.so" \
-    "a0859f5221008052e883003938240b94" "a0859f5221008052e8830039e0031f2a" > /dev/null
+    "340540f9ba3800902897773948050037" "340540f9ba380090289777392a000014" > /dev/null
 
 BUILD_APK_IN_APEX "$TMP_DIR/unknown/apex_payload/app/Bluetooth@BP2A.250605.031.A3/Bluetooth.apk"
 BUILD_APK_IN_APEX "$TMP_DIR/unknown/apex_payload/javalib/framework-bluetooth.jar"

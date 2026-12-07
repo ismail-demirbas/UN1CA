@@ -5,19 +5,25 @@
 # - DO NOT add any parenthesis or statements (eg. "fabriccrypto" and NOT "expanttypeattribute ... (fabriccrypto)")
 # - DO NOT add unnecessary types or remove the existing ones unless they aren't necessary anymore for all devices
 
-# gta8wifi (A8 vendor 30.0)
+# gta8wifi / gta8 (A8 vendor 30.0)
 ENTRIES+="
-DMM-daemon
-DMM-daemon_exec
 data_transfer
 data_transfer_exec
 fpspolicy-server_service
 proc_partition
+"
+
+# LTE (gta8) vendor bu attribute'lari kullaniyor, yalniz Wi-Fi'de sil
+if [ "$TARGET_CODENAME" = "gta8wifi" ]; then
+ENTRIES+="
+DMM-daemon
+DMM-daemon_exec
 sec-ril
 sec-ril_exec
 sec-sh
 sec-sh_exec
 "
+fi
 
 # One UI 8.0 additions
 ENTRIES+="

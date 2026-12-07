@@ -1,0 +1,1 @@
+package_extract_file("vbmeta.img", "/dev/block/by-name/vbmeta");

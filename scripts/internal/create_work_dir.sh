@@ -145,6 +145,13 @@ COPY_TARGET_KERNEL()
     else
         [ -d "$WORK_DIR/kernel" ] && rm -rf "$WORK_DIR/kernel"
     fi
+
+    if [ -f "$SRC_DIR/target/$TARGET_CODENAME/boot.img" ]; then
+        LOG_STEP_IN "- Copying prebuilt target boot.img"
+        mkdir -p "$WORK_DIR/kernel"
+        EVAL "cp -a \"$SRC_DIR/target/$TARGET_CODENAME/boot.img\" \"$WORK_DIR/kernel/boot.img\"" || exit 1
+        LOG_STEP_OUT
+    fi
 }
 # ]
 
@@ -153,5 +160,11 @@ mkdir -p "$WORK_DIR/configs"
 COPY_SOURCE_FIRMWARE
 COPY_TARGET_FIRMWARE
 COPY_TARGET_KERNEL
+
+if [ -f "$SRC_DIR/target/$TARGET_CODENAME/vbmeta.img" ] && [ -d "$FW_DIR/$TARGET_FIRMWARE_PATH" ]; then
+    LOG "- Copying prebuilt vbmeta.img to target firmware avb"
+    mkdir -p "$FW_DIR/$TARGET_FIRMWARE_PATH/avb"
+    EVAL "cp -a \"$SRC_DIR/target/$TARGET_CODENAME/vbmeta.img\" \"$FW_DIR/$TARGET_FIRMWARE_PATH/avb/vbmeta.img\"" || exit 1
+fi
 
 exit 0

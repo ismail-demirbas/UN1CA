@@ -1,0 +1,5 @@
+ro.build.product=gta8
+ro.build.flavor=gta8xx-user
+ro.product.system.device=gta8
+ro.product.system.model=SM-X205
+ro.product.system.name=gta8xx

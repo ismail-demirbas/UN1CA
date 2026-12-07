@@ -1,4 +1,4 @@
 id=sepol_a8
 name=A8 sepolicy rules
 author=ismail
-description=thermald/hal_thermal_ext/hal_audio_default/hal_gnss_default allow kurallari
+description=sepolicy rules

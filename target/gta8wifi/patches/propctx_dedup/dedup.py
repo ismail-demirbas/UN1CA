@@ -18,7 +18,7 @@ for rel, editable in files:
             continue
         key = (a[0], "exact" if len(a) > 2 and a[2] == "exact" else "prefix")
         if key in seen:
-            tag = "SIL" if editable else "DOKUNULMADI"
+            tag = "SIL" if editable else "UNTOUCHED"
             print(f"{tag} {rel}:{i+1} {key[0]} [{key[1]}] {a[1]} <-> {seen[key]}")
             if editable:
                 lines[i] = "#DUP: " + l

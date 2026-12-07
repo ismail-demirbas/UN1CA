@@ -1,0 +1,4 @@
+id=powermenu_background_fix
+name=power menu background blur-off crash fix
+author=ismail
+description=Fix for an NPE that occurred because the power menu background view was not created when blur was disabled

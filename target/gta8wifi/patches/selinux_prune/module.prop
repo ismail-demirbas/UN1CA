@@ -1,0 +1,4 @@
+id=selinux_prune
+name=selinux mapping prune
+author=ismail
+description=The vendor deletes the _30_0 attribute lines that were not declared in the cil from the mapping.

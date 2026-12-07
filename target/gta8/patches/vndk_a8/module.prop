@@ -1,0 +1,4 @@
+id=vndk_a8
+name=VNDK v30 (A8)
+author=ismail
+description=Adds A8 stock VNDK v30 APEX and patches system_ext vintf manifest.
